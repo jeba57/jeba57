@@ -9,16 +9,16 @@ I enjoy working across the entire development lifecycle, from designing database
 My primary interests lie in **Backend Engineering, Full-Stack Development, System Design, and Database Architecture**. I work with the MERN stack, Next.js, TypeScript, and modern backend technologies, constantly exploring better ways to build secure, maintainable, and efficient applications.
 
 
-### 🚀 Engineering Highlights
+###  Engineering Highlights
 
-- 💳 **Real-World Payment Systems:** Integrated Razorpay to enable actual customer payments, payment verification, and transaction workflows.
-- 🚚 **Logistics & Delivery Integration:** Working with courier APIs and webhooks for automated AWB generation, pickup scheduling, and real-time shipment tracking.
-- 🔐 **Authentication & Application Security:** Implementing JWT authentication, session management, role-based access control (RBAC), and protected API routes.
-- ⚙️ **Backend Architecture:** Designing RESTful APIs, modular services, reusable business logic, and service-repository patterns.
-- 🗄️ **Database & Performance:** Working with PostgreSQL, MongoDB, Prisma ORM, and Redis for relational data modeling, caching, and efficient data management.
-- 🏗️ **End-to-End Product Development:** Building complete applications with buyer, seller, and admin workflows, order management, and payment processing.
+- **Real-World Payment Systems:** Integrated Razorpay to enable actual customer payments, payment verification, and transaction workflows.
+- **Logistics & Delivery Integration:** Working with courier APIs and webhooks for automated AWB generation, pickup scheduling, and real-time shipment tracking.
+- **Authentication & Application Security:** Implementing JWT authentication, session management, role-based access control (RBAC), and protected API routes.
+- **Backend Architecture:** Designing RESTful APIs, modular services, reusable business logic, and service-repository patterns.
+- **Database & Performance:** Working with PostgreSQL, MongoDB, Prisma ORM, and Redis for relational data modeling, caching, and efficient data management.
+- **End-to-End Product Development:** Building complete applications with buyer, seller, and admin workflows, order management, and payment processing.
 
-### 🛠️ Technologies I Work With
+### Technologies I Work With
 
 - **Languages:** C, C++, Java, JavaScript, TypeScript, SQL
 - **Frontend:** React.js, Next.js, HTML, CSS
@@ -29,7 +29,7 @@ My primary interests lie in **Backend Engineering, Full-Stack Development, Syste
 - **Integrations:** Razorpay, Courier APIs, Webhooks
 - **Tools & DevOps:** Git, GitHub, Docker, Postman, Cypress, Vercel, Render
 
-### 🌱 Currently Exploring
+###  Currently Exploring
 
 - Strengthening Data Structures & Algorithms and problem-solving skills.
 - Learning System Design, High-Level Design (HLD), and Low-Level Design (LLD).
