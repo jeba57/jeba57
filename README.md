@@ -1,4 +1,4 @@
-# Hi, I'm Jeba Khatun! 👋
+<h1 align="center">Hi, I'm Jeba Khatun 👋</h1>
 
 ### 👩‍💻 About Me
 
@@ -8,6 +8,21 @@ I enjoy working across the entire development lifecycle, from designing database
 
 My primary interests lie in **Backend Engineering, Full-Stack Development, System Design, and Database Architecture**. I work with the MERN stack, Next.js, TypeScript, and modern backend technologies, constantly exploring better ways to build secure, maintainable, and efficient applications.
 
+
+<br/>
+
+## 💼 Currently
+
+**Full Stack Developer Intern @ Wisdom Tech IT Services** *(Jul 2026 – Present)*
+
+Building an at-home salon & spa booking platform with the MERN stack:
+
+-  Shipped **20+ features and API endpoints**, from service browsing to real-time booking requests
+-  Designed an **admin approval flow** that checks bookings against provider availability
+-  Added **email confirmations and Razorpay payments**, and tested every API in Postman
+-  Work through Git/GitHub **code reviews** with the engineering team
+
+<br/>
 
 ###  Engineering Highlights
 
