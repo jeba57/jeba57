@@ -40,5 +40,3 @@ My primary interests lie in **Backend Engineering, Full-Stack Development, Syste
 
 
 
-**Building with curiosity. Engineering with purpose. Growing every day. 🚀**
-
